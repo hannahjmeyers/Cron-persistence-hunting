@@ -1,0 +1,1 @@
+echo "pretend crypto miner"
